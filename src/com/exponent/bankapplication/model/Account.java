@@ -2,7 +2,7 @@ package com.exponent.bankapplication.model;
 
 public class Account {
 	
-	private int accountNumber;
+	private  long accountNumber ;
 	private String name;
 	private String adharCardNumber;
 	private String pancard;
@@ -10,10 +10,10 @@ public class Account {
 	private String email;
 	private double accountBalance;  
 	
-	public int getAccountNumber() {
+	public long getAccountNumber() {
 		return accountNumber;
 	}
-	public void setAccountNumber(int accountNumber) {
+	public void setAccountNumber(long accountNumber) {
 		this.accountNumber = accountNumber;
 	}
 	public String getName() {

@@ -19,20 +19,22 @@ public class AdminController {
 			System.out.println("Please choose an option from the menu to continue.");
 			System.out.println("*******************************");
 			System.out.println("|        Create Account        |");
-			System.out.println("*******************************");
+			System.out.println("|******************************|");
 			System.out.println("|1 |create account             |  ");
-			System.out.println("--------------------------------");
+			System.out.println("|------------------------------|");
 			System.out.println("|2 | Show account details      |");
-			System.out.println("---------------------------------");
+			System.out.println("|------------------------------|");
 			System.out.println("|3 |show account Balance       |");
-			System.out.println("---------------------------------");
+			System.out.println("|------------------------------|");
 			System.out.println("|4 | Deposit Money             |");
-			System.out.println("---------------------------------");
+			System.out.println("|------------------------------|");
 			System.out.println("|5 |Withdraw Money             |");
-			System.out.println("---------------------------------");
-			System.out.println("|6 | Update Account Details    |");
-			System.out.println("---------------------------------");
-			System.out.println("|7 |Exit                       |");
+			System.out.println("|------------------------------|");
+			System.out.println("|6 |Update Details             |");
+			System.out.println("|------------------------------|");
+			System.out.println("|7 |Delete Acoount             |");
+			System.out.println("|------------------------------|");
+			System.out.println("|8 |Exit                       |");
 			System.out.println(" *******************************");
 			System.out.println("Please Enter Your choice in between 1 to 7....");
 			
@@ -64,6 +66,10 @@ public class AdminController {
 				break;
 				
 			case 7:
+				rbi.deleteAccount();
+				break;
+				
+			case 8:
 				flag=false;
 				break;
 
